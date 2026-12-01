@@ -1,0 +1,77 @@
+[
+    {
+        "archivo":  "requirements.txt",
+        "SHA256":  "DCE777A43082E0219D3F4EE95565F05162BA88C3E745365B3C3D8FE85E3A699F",
+        "bytes":  115
+    },
+    {
+        "archivo":  "base/safety91.py",
+        "SHA256":  "E6E4231622292523EE8EE3F836F664E54886E1A768A127E40BB402C23C38AC49",
+        "bytes":  2136
+    },
+    {
+        "archivo":  "base/portal_integrado/app_cloud.py",
+        "SHA256":  "76DBC0B0F5B48339433F286370685997FD4DBFDB0D4A51ABC146530920DC8564",
+        "bytes":  982
+    },
+    {
+        "archivo":  "base/portal_integrado/pages/auditoria_cloud.py",
+        "SHA256":  "74860FAFFF4431D72680A844CB7279F7DC7C504AC37BE48C6D0F70972053C0C0",
+        "bytes":  676
+    },
+    {
+        "archivo":  "base/portal_integrado/pages/futbol_cloud.py",
+        "SHA256":  "F6D317A1B8B82871CDA960E074D7C241E3D9A9803BDA00B1051E87DAC3340B89",
+        "bytes":  1660
+    },
+    {
+        "archivo":  "base/portal_integrado/pages/inicio_cloud.py",
+        "SHA256":  "65794893EFB8321B13A4E8257F697D14D1E4A7B1707030022327B527301B5546",
+        "bytes":  711
+    },
+    {
+        "archivo":  "base/portal_integrado/pages/radar_dobles_v21.py",
+        "SHA256":  "1367CC01211B89419AD124F143F0E5592F7BB7A674CD637E00BA071945CF6A2D",
+        "bytes":  3234
+    },
+    {
+        "archivo":  "base/portal_integrado/pages/singles_cloud.py",
+        "SHA256":  "17BB1F76C9AABFD539A29C1833896C44B42C60258C401E1296DA9F6011E9269C",
+        "bytes":  3942
+    },
+    {
+        "archivo":  "base/portal_integrado/radar_v174/modelo_poisson_v17.py",
+        "SHA256":  "5DA39884501CAFB56F103C37313961D3629C3A9D8516993EFD1556E59EE172B2",
+        "bytes":  4945
+    },
+    {
+        "archivo":  "base/portal_integrado/radar_v174/tests/test_modelo_poisson_v17.py",
+        "SHA256":  "A8F2B10BAD1D8E664D365D22670566736138350910F289BD3587B30281C194B7",
+        "bytes":  3780
+    },
+    {
+        "archivo":  "base/radar_v21/radar_live.py",
+        "SHA256":  "20A77FF066593E672FDE782994FA9D0367812423F1E2EE3AD41FE79772A8443B",
+        "bytes":  9706
+    },
+    {
+        "archivo":  "base/radar_v21/test_radar_live.py",
+        "SHA256":  "A8CE697AB852CE3C26E104D39ED422A2E6380C5A16F009F9497AB27F07EE91D2",
+        "bytes":  4415
+    },
+    {
+        "archivo":  "base/radar_v21/B44_LIVE12/dobles_live_v21.py",
+        "SHA256":  "FE41FA1038302D393E1D8C2566760655C8907072D020ED9B572B20BA60F58B24",
+        "bytes":  6991
+    },
+    {
+        "archivo":  "base/radar_v21/B44_LIVE12/geografia_v21.py",
+        "SHA256":  "688A936C045D34AD959B5B7A10BBC29317B69351AC1F0625241BB2B12FAFA6C8",
+        "bytes":  2855
+    },
+    {
+        "archivo":  "base/radar_v21/B44_LIVE12/test_b44_live12.py",
+        "SHA256":  "95A579B02B461D17ED08F59AAECCFE46C2C57E0B500E90AD68D726F984E65591",
+        "bytes":  3972
+    }
+]
