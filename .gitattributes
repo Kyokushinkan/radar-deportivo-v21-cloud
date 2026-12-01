@@ -1,0 +1,16 @@
+# Preserve certified file bytes
+/base/portal_integrado/app_cloud.py -text
+/base/portal_integrado/pages/auditoria_cloud.py -text
+/base/portal_integrado/pages/futbol_cloud.py -text
+/base/portal_integrado/pages/inicio_cloud.py -text
+/base/portal_integrado/pages/radar_dobles_v21.py -text
+/base/portal_integrado/pages/singles_cloud.py -text
+/base/portal_integrado/radar_v174/modelo_poisson_v17.py -text
+/base/portal_integrado/radar_v174/tests/test_modelo_poisson_v17.py -text
+/base/radar_v21/B44_LIVE12/dobles_live_v21.py -text
+/base/radar_v21/B44_LIVE12/geografia_v21.py -text
+/base/radar_v21/B44_LIVE12/test_b44_live12.py -text
+/base/radar_v21/radar_live.py -text
+/base/radar_v21/test_radar_live.py -text
+/base/safety91.py -text
+/requirements.txt -text
