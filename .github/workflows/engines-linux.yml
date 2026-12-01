@@ -1,0 +1,30 @@
+name: Radar V21 Engines Linux
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-engines:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14.10'
+
+      - name: Verify engines
+        run: python -B validate_engines.py
+
+      - name: Verify Safety91
+        run: python -B validate_safety.py
